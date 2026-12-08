@@ -1,0 +1,11 @@
+{
+  "id": "stashfiller",
+  "name": "Stash Filler",
+  "description": "Developer convenience: /fillstash fills the account's special stash tabs — every currency, essence and Blight oil to the tab's maximum stack, every Delve fossil/resonator, and one unique per Unique collection slot. Creates the tab when it is missing.",
+  "author": "LocalExile",
+  "version": "1.0.0",
+  "kind": "script",
+  "depends": ["Game"],
+  "leagues": "all",
+  "enabled": true
+}

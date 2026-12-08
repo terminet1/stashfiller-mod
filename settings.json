@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "settings": {
+    "stackAmount": {
+      "type": "integer",
+      "default": 10000,
+      "min": 1,
+      "max": 100000,
+      "label": "Stack amount",
+      "description": "How many of each item type /fillstash tries to put in its tab slot, capped by the tab's own stack limit (currency slots are usually 10000, other special tabs 5000). One is enough to leave a slot at its maximum."
+    }
+  }
+}
